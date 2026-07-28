@@ -129,7 +129,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        224,
+        432,
         384
       ],
       "credentials": {
@@ -287,7 +287,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        688,
+        896,
         512
       ],
       "credentials": {
@@ -306,7 +306,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        688,
+        896,
         368
       ]
     },
@@ -397,14 +397,22 @@
                 {
                   "name": "No VIP",
                   "value": "No VIP"
+                },
+                {
+                  "name": "Descartar",
+                  "value": "Descartar"
+                },
+                {
+                  "name": "Estandar",
+                  "value": "Estandar"
                 }
               ],
               "readOnly": false,
               "removed": false
             },
             {
-              "id": "Estado",
-              "displayName": "Estado",
+              "id": "Estado (HITL)",
+              "displayName": "Estado (HITL)",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
@@ -452,7 +460,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        880,
+        1088,
         368
       ],
       "credentials": {
@@ -491,7 +499,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        1040,
+        1248,
         368
       ]
     },
@@ -516,159 +524,9 @@
           "mappingMode": "defineBelow",
           "value": {
             "id": "={{ $('Actualizar Clasificacion IA').item.json.id }}",
-            "Estado (HITL)": "Rechazado"
-          },
-          "matchingColumns": [
-            "id"
-          ],
-          "schema": [
-            {
-              "id": "id",
-              "displayName": "id",
-              "required": false,
-              "defaultMatch": true,
-              "display": true,
-              "type": "string",
-              "readOnly": true,
-              "removed": false
-            },
-            {
-              "id": "Nombre",
-              "displayName": "Nombre",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "string",
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Email",
-              "displayName": "Email",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "string",
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Mensaje",
-              "displayName": "Mensaje",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "string",
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Tier IA",
-              "displayName": "Tier IA",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "options",
-              "options": [
-                {
-                  "name": "VIP",
-                  "value": "VIP"
-                },
-                {
-                  "name": "No VIP",
-                  "value": "No VIP"
-                }
-              ],
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Estado (HITL)",
-              "displayName": "Estado (HITL)",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "options",
-              "options": [
-                {
-                  "name": "Aprobado",
-                  "value": "Aprobado"
-                },
-                {
-                  "name": "Rechazado",
-                  "value": "Rechazado"
-                },
-                {
-                  "name": "Pendiente",
-                  "value": "Pendiente"
-                }
-              ],
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Respuesta IA",
-              "displayName": "Respuesta IA",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "string",
-              "readOnly": false,
-              "removed": false
-            }
-          ],
-          "attemptToConvertTypes": false,
-          "convertFieldsToString": false
-        },
-        "options": {
-          "typecast": true
-        }
-      },
-      "id": "3050526b-006c-432e-a6ea-18bfebf06e3f",
-      "name": "Marcar Rechazado por Humano",
-      "type": "n8n-nodes-base.airtable",
-      "typeVersion": 2.2,
-      "position": [
-        1424,
-        832
-      ],
-      "credentials": {
-        "airtableTokenApi": {
-          "id": "Kvma8mcZPgWPZ8br",
-          "name": "Airtable Personal Access Token account"
-        }
-      },
-      "disabled": true
-    },
-    {
-      "parameters": {
-        "operation": "update",
-        "base": {
-          "__rl": true,
-          "value": "appghZC2XMhUI2ZWZ",
-          "mode": "list",
-          "cachedResultName": "TP Final Coder House",
-          "cachedResultUrl": "https://airtable.com/appghZC2XMhUI2ZWZ"
-        },
-        "table": {
-          "__rl": true,
-          "value": "tblTTy8R78spO3Suq",
-          "mode": "list",
-          "cachedResultName": "Table 1",
-          "cachedResultUrl": "https://airtable.com/appghZC2XMhUI2ZWZ/tblTTy8R78spO3Suq"
-        },
-        "columns": {
-          "mappingMode": "defineBelow",
-          "value": {
-            "id": "={{ $('Actualizar Clasificacion IA').item.json.id }}",
             "Respuesta IA": "=",
-            "Tier IA": "No VIP"
+            "Tier IA": "No VIP",
+            "Estado (HITL)": "Rechazado"
           },
           "matchingColumns": [
             "id"
@@ -791,7 +649,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        1232,
+        1440,
         464
       ],
       "credentials": {
@@ -810,7 +668,7 @@
       "type": "@n8n/n8n-nodes-langchain.chainLlm",
       "typeVersion": 1.9,
       "position": [
-        384,
+        592,
         384
       ],
       "id": "1b072804-10df-4180-9e92-d3057f72d5eb",
@@ -820,12 +678,14 @@
     },
     {
       "parameters": {
-        "options": {}
+        "options": {
+          "maxOutputTokens": 800
+        }
       },
       "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
       "typeVersion": 1.1,
       "position": [
-        448,
+        656,
         528
       ],
       "id": "0a846be1-aa59-4d25-83b1-86a0399e5671",
@@ -846,7 +706,7 @@
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2.1,
       "position": [
-        48,
+        128,
         384
       ],
       "id": "0c095393-23b8-4ca1-b76e-3cf88aee9e1c",
@@ -875,7 +735,7 @@
           "mappingMode": "defineBelow",
           "value": {
             "id": "={{ $('Actualizar Clasificacion IA').item.json.id }}",
-            "Estado": "Aprobado"
+            "Estado (HITL)": "Aprobado"
           },
           "matchingColumns": [
             "id"
@@ -892,8 +752,8 @@
               "removed": false
             },
             {
-              "id": "Name",
-              "displayName": "Name",
+              "id": "Nombre",
+              "displayName": "Nombre",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
@@ -925,8 +785,8 @@
               "removed": false
             },
             {
-              "id": "Estado",
-              "displayName": "Estado",
+              "id": "Tier IA",
+              "displayName": "Tier IA",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
@@ -934,13 +794,34 @@
               "type": "options",
               "options": [
                 {
-                  "name": "Todo",
-                  "value": "Todo"
+                  "name": "VIP",
+                  "value": "VIP"
                 },
                 {
-                  "name": "In progress",
-                  "value": "In progress"
+                  "name": "No VIP",
+                  "value": "No VIP"
                 },
+                {
+                  "name": "Descartar",
+                  "value": "Descartar"
+                },
+                {
+                  "name": "Estandar",
+                  "value": "Estandar"
+                }
+              ],
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Estado (HITL)",
+              "displayName": "Estado (HITL)",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
                 {
                   "name": "Aprobado",
                   "value": "Aprobado"
@@ -950,12 +831,8 @@
                   "value": "Rechazado"
                 },
                 {
-                  "name": "Fallo IA",
-                  "value": "Fallo IA"
-                },
-                {
-                  "name": "No VIP",
-                  "value": "No VIP"
+                  "name": "Pendiente",
+                  "value": "Pendiente"
                 }
               ],
               "readOnly": false,
@@ -985,7 +862,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        1520,
+        1728,
         272
       ],
       "credentials": {
@@ -997,19 +874,68 @@
     },
     {
       "parameters": {
+        "resume": "webhook",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1584,
+        272
+      ],
+      "id": "1d4d76cc-96c5-40f6-b3a9-e454db9c8606",
+      "name": "Wait",
+      "webhookId": "439fa138-f0d2-4c46-bc5b-b18a4508ad68"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "c7a9586f-3fe4-485d-9842-4b2d4b28d0a9",
+              "leftValue": "={{ $json.body.email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        288,
+        384
+      ],
+      "id": "c54dfe97-290b-4776-89d7-b50e70edaf8e",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
         "sendTo": "=nicolas.aalvarez01@gmail.com",
         "subject": "=Nuevo Lead VIP Pendiente: {{ $('Actualizar Clasificacion IA').item.json.fields.Nombre }}",
-        "message": "=<p>Nuevo Lead VIP detectado. Se ha registrado en Airtable con estado Pendiente. Por favor revise el panel para su posterior gestión.</p>\n<ul>\n  <li><b>Nombre:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Nombre }}</li>\n  <li><b>Email:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Email }}</li>\n  <li><b>Mensaje:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Mensaje }}</li>\n</ul>",
+        "message": "=<p>Nuevo Lead VIP detectado. Se ha registrado en Airtable con estado Pendiente. Por favor revise el panel para su posterior gestión.</p>\n<ul>\n  <li><b>Nombre:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Nombre }}</li>\n  <li><b>Email:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Email }}</li>\n  <li><b>Mensaje:</b> {{ $('Registrar Lead (Pendiente)').item.json.fields.Mensaje }}</li>\n</ul>\n<p><a href=\"{{ $execution.resumeUrl }}\" target=\"_blank\">Haz clic aquí para aprobar y continuar el flujo</a></p>",
         "options": {
           "appendAttribution": false
         }
       },
       "id": "d0d6878c-8928-436b-ac37-44a8eeef54c3",
-      "name": "Aprobación/Rechazo (HITL)",
+      "name": "Human-in-the-loop",
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.2,
       "position": [
-        1232,
+        1440,
         272
       ],
       "webhookId": "c2f969d5-85c3-4650-951a-875a209b237c",
@@ -1022,18 +948,26 @@
     },
     {
       "parameters": {
-        "amount": 2,
-        "unit": "minutes"
+        "sendTo": "={{ $('Webhook').item.json.body.email }}",
+        "subject": "Actualización sobre tu postulación",
+        "message": "=<p>Hola {{ $('Webhook').item.json.body.nombre }},</p> <p>Gracias por tu interés. Hemos procesado tu información y en este momento no cumplís con los criterios necesarios para calificar como lead VIP.</p> <p>Atentamente,<br>El equipo</p>",
+        "options": {}
       },
-      "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
       "position": [
-        1376,
-        272
+        1616,
+        464
       ],
-      "id": "1d4d76cc-96c5-40f6-b3a9-e454db9c8606",
-      "name": "Wait",
-      "webhookId": "439fa138-f0d2-4c46-bc5b-b18a4508ad68"
+      "id": "34b471ca-138d-47d4-83b5-f534cb86c7fe",
+      "name": "Mensaje de Rechazado",
+      "webhookId": "053c29ca-71cd-46d8-947a-e94ad42e3717",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "y65SO09ve395ZzFQ",
+          "name": "Gmail account"
+        }
+      }
     }
   ],
   "pinData": {},
@@ -1075,7 +1009,7 @@
       "main": [
         [
           {
-            "node": "Aprobación/Rechazo (HITL)",
+            "node": "Human-in-the-loop",
             "type": "main",
             "index": 0
           }
@@ -1122,18 +1056,7 @@
       "main": [
         [
           {
-            "node": "Registrar Lead (Pendiente)",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Aprobación/Rechazo (HITL)": {
-      "main": [
-        [
-          {
-            "node": "Wait",
+            "node": "Filter",
             "type": "main",
             "index": 0
           }
@@ -1150,6 +1073,39 @@
           }
         ]
       ]
+    },
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "Registrar Lead (Pendiente)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Human-in-the-loop": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marcar Lead No VIP": {
+      "main": [
+        [
+          {
+            "node": "Mensaje de Rechazado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": true,
@@ -1157,7 +1113,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "0acd313a-cb1d-4669-bdb7-07d9b0f0b367",
+  "versionId": "f5d51052-4835-4a68-9da7-716cef99a60a",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "d97c1497dcdc1e0a8fcc7a0f12f8d56fa809b193af151efa899338e1663e17a9"
