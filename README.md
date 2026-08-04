@@ -31,3 +31,17 @@ Pipeline de automatización inteligente diseñado en **n8n** para la recepción,
 * **Rama de Rechazo (No VIP):** Procesamiento automático de leads descartados, con actualización de estado en Airtable y envío de correo de cierre.
 * **Rama VIP con HITL Síncrono:** Pausa real del pipeline a la espera de la aprobación del operador mediante la URL dinámica de reanudación (`{{ $execution.resumeUrl }}`).
 * **Gestión de Errores:** Captura de fallos en la capa de IA asegurando la estabilidad operativa del sistema.
+
+* ## Documentación Complementaria
+
+| Documento | Contenido |
+|---|---|
+| [`docs/01_Diagrama_Arquitectura.pdf`](docs/01_Diagrama_Arquitectura.pdf) | Diagrama completo: triggers, routers, nodo IA, manejo de errores, HITL y destino de datos |
+| [`docs/02_Esquemas_JSON_Transferencia_Datos.md`](docs/02_Esquemas_JSON_Transferencia_Datos.md) | Esquemas JSON reales de cada intercambio de datos entre nodos |
+| [`docs/03_Matriz_Optimizacion_Costos_Modelos.md`](docs/03_Matriz_Optimizacion_Costos_Modelos.md) | Justificación de modelo por tarea (Gemini vs. GPT-4o-mini vs. Claude) |
+| [`docs/04_Minimizacion_Datos_Prevencion_Loops.md`](docs/04_Minimizacion_Datos_Prevencion_Loops.md) | Política de minimización de datos y prevención de bucles infinitos |
+| [`docs/05_Dashboard_KPIs_Conceptual.md`](docs/05_Dashboard_KPIs_Conceptual.md) | Diseño del panel de control (KPIs + tasa de error) sobre Airtable |
+| [`docs/06_Arquitectura_Multicanal.md`](docs/06_Arquitectura_Multicanal.md) | Extensión de notificaciones a Slack / WhatsApp |
+
+**Dashboard en vivo (Shared View):** https://airtable.com/invite/l?inviteId=invd2rhllMJSqBEsA&inviteToken=1c505e95a7c312f1391370b0d059a37e5d6df4a4e50263b98017dbb34fa89b6c&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
+```
