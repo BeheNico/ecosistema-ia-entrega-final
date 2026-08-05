@@ -32,7 +32,7 @@ Pipeline de automatización inteligente diseñado en **n8n** para la recepción,
 * **Rama VIP con HITL Síncrono:** Pausa real del pipeline a la espera de la aprobación del operador mediante la URL dinámica de reanudación (`{{ $execution.resumeUrl }}`).
 * **Gestión de Errores:** Captura de fallos en la capa de IA asegurando la estabilidad operativa del sistema.
 
-* ## Documentación Complementaria
+## Documentación Complementaria
 
 | Documento | Contenido |
 |---|---|
@@ -44,4 +44,3 @@ Pipeline de automatización inteligente diseñado en **n8n** para la recepción,
 | [`docs/06_Arquitectura_Multicanal.md`](docs/06_Arquitectura_Multicanal.md) | Extensión de notificaciones a Slack / WhatsApp |
 
 **Dashboard en vivo (Shared View):** https://airtable.com/appghZC2XMhUI2ZWZ/shrCBzSjAs4tALPwk
-```
