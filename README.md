@@ -43,5 +43,5 @@ Pipeline de automatización inteligente diseñado en **n8n** para la recepción,
 | [`docs/05_Dashboard_KPIs_Conceptual.md`](docs/05_Dashboard_KPIs_Conceptual.md) | Diseño del panel de control (KPIs + tasa de error) sobre Airtable |
 | [`docs/06_Arquitectura_Multicanal.md`](docs/06_Arquitectura_Multicanal.md) | Extensión de notificaciones a Slack / WhatsApp |
 
-**Dashboard en vivo (Shared View):** https://airtable.com/invite/l?inviteId=invd2rhllMJSqBEsA&inviteToken=1c505e95a7c312f1391370b0d059a37e5d6df4a4e50263b98017dbb34fa89b6c&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
+**Dashboard en vivo (Shared View):** https://airtable.com/appghZC2XMhUI2ZWZ/shrCBzSjAs4tALPwk
 ```
